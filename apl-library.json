@@ -1,0 +1,20 @@
+{
+  "name": "stdlibs",
+  "package": "stdlibs",
+  "version": "1.0.0",
+  "title": "مكتبة stdlibs — مكتبة stdlibs للغة APL للغة APL",
+  "description": "مكتبة stdlibs للغة APL. كلمات عربية للغة APL تلف حزمة stdlibs.",
+  "entry": "stdlibs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stdlibs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stdlibs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stdlibs"
+}
